@@ -1,4 +1,5 @@
 ### Welcome to the Chords wiki!
+A virtual collaboration platform for working professionals, Collage students and people working in different locations and time zones for effective and easy professional communication. 
 ### Photos
 ### Team Members
 1. Beibei Zhang 
@@ -16,9 +17,6 @@
 
 ### Test Cases
 
-### Demo Video
-### Source Code
-### User Manual
 ### Technologies
 * React JS
 * Firebase

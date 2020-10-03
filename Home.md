@@ -13,7 +13,7 @@ A virtual collaboration platform for working professionals, Collage students and
 
 ### Product Backlog
 Semester 1:
-[Chords Backlog 1](https://ps0108.atlassian.net/secure/RapidBoard.jspa?projectKey=CHORDS&rapidView=1&view=planning.nodetail&atlOrigin=eyJpIjoiNGUyZDY3NDM3NGNmNGQxODg2ZDI1NjlmODViZjk4YTYiLCJwIjoiaiJ9)
+[Backlog 1](https://ps0108.atlassian.net/secure/RapidBoard.jspa?projectKey=CHORDS&rapidView=1&view=planning.nodetail&atlOrigin=eyJpIjoiNGUyZDY3NDM3NGNmNGQxODg2ZDI1NjlmODViZjk4YTYiLCJwIjoiaiJ9)
 ### Sprint and Retrospective
 
 
